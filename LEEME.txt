@@ -1,0 +1,54 @@
+TINTA Y TERROR · Josep Català — Web lista para subir
+=====================================================
+
+CONTENIDO
+  index.html            Página principal (la web entera)
+  css/estilos.css       Estilos, con las fuentes incluidas
+  js/app.js             Programación (Grimorio, carrusel, formularios...)
+  fonts/                Tipografías propias (Grenze Gotisch, Crimson Pro, Oswald)
+  img/                  Portadas, banner, retratos y foto del autor
+  libros/               EPUB del libro gratis (La_ventana_oscura.epub)
+  audio/                Los dos audios del reproductor (MP3)
+  favicon.svg           Icono de la pestaña del navegador
+  robots.txt            Indicaciones para buscadores
+  sitemap.xml           Mapa del sitio
+  .nojekyll             Necesario solo si usas GitHub Pages (no lo borres)
+
+CÓMO SUBIRLA
+  1. Descomprime el ZIP.
+  2. Sube TODO el contenido de la carpeta "sitio-web" a la raíz de tu servidor
+     (normalmente public_html, www o htdocs), por FTP o desde el panel del hosting.
+     Mantén las carpetas tal cual: index.html debe quedar en la raíz.
+  3. GitHub Pages (josepcatala.github.io): sube el contenido al repositorio
+     "josepcatala.github.io" y espera 1-2 minutos.
+  4. Abre la dirección en el navegador y comprueba que se ven las fuentes y las imágenes.
+
+TIPOGRAFÍAS
+  Van dentro de la carpeta fonts/ y se cargan desde tu propia web, sin Google.
+  Todos los visitantes verán exactamente las mismas letras, y no se envía ningún
+  dato a terceros por este motivo (importante para el RGPD).
+
+ANTES DE HACERLA PÚBLICA (importante)
+  1. Dominio: robots.txt y sitemap.xml apuntan a https://josepcatala.github.io/
+     Si vas a usar otra dirección, cámbiala en esos dos archivos.
+  2. Política de privacidad, aviso legal y aviso de cookies: la web recoge nombre
+     y correo (formulario de "Libros gratis" y de contacto) y usa Web3Forms para
+     recibirlos. Hacen falta esos textos legales, enlazados desde la casilla de
+     consentimiento y el pie de página.
+  3. Prueba el formulario de "Libros gratis" con un correo tuyo: debe llegarte el
+     aviso a lofisoul51@gmail.com (mira también en spam la primera vez). Si falla,
+     el visitante ve un botón de respaldo para enviarlo por correo.
+  4. Activa HTTPS en tu servidor (candado en el navegador).
+  5. El EPUB está en libros/La_ventana_oscura.epub: cualquiera que conozca esa
+     dirección podrá descargarlo sin suscribirse.
+
+AUDIOS
+  El reproductor (bajo la frase "Dos volúmenes...") usa los dos MP3 de la carpeta audio/.
+  Los he comprimido a 96 kbps para que pesen la mitad (unos 9 MB cada uno) sin
+  perder claridad de voz. Si prefieres tus originales, sustituye esos dos archivos
+  conservando el mismo nombre. No se descargan hasta que el visitante pulsa play.
+
+PUEDES CAMBIAR SIN ROMPER NADA
+  - Textos: dentro de index.html (secciones) y js/app.js (Grimorio y Oráculo).
+  - Colores: variables al principio de css/estilos.css (--bg, --ink, --red...).
+  - Enlaces de compra: en index.html (busca "amazon.es").
