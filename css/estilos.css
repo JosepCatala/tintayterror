@@ -294,6 +294,12 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
 .dh .mi,.dh h3,.dh .au{overflow-wrap:anywhere}
 .buy{left:auto;right:0;top:50%;bottom:auto;transform:translateY(-50%);writing-mode:vertical-rl;padding:20px 10px;font-size:12px;letter-spacing:.18em;border-bottom:0;border-left:4px solid var(--ink)}
 @media(max-width:860px){.buy{left:0;right:0;top:auto;bottom:0;transform:none;writing-mode:horizontal-tb;text-align:center;padding:15px 12px calc(15px + env(safe-area-inset-bottom,0px));border-left:0;border-top:3px solid var(--ink);box-shadow:0 -6px 18px rgba(0,0,0,.2)}body{padding-bottom:58px}}
+.mail{margin:14px 0 0;font-size:18px}
+.mail a{color:var(--band-ink);text-decoration:underline}
+.mail a:hover{color:var(--redl)}
+@keyframes gfall3{0%,12%{opacity:0;transform:translateY(0) rotate(45deg) scale(.2);animation-timing-function:ease-out}20%{opacity:1}44%{opacity:1;transform:translateY(0) rotate(45deg) scale(1);animation-timing-function:cubic-bezier(.5,0,.9,.4)}86%{opacity:1;transform:translateY(var(--f)) rotate(45deg) scale(1)}100%{opacity:0;transform:translateY(calc(var(--f) + 14px)) rotate(45deg) scale(.85)}}
+.drips b{animation-name:gfall3}
+@media(prefers-reduced-motion:reduce){.drips b{display:block;animation:none;opacity:1;transform:rotate(45deg)}}
 .lede-box{position:absolute;z-index:2;left:2vw;width:41vw;top:calc(45.2vw + 70px)}
 .player{margin-top:20px;border:1px solid var(--line);background:var(--stone);padding:12px 14px;text-align:left}
 .pl-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
